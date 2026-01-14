@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .test { background: #f0f0f0; padding: 10px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>系统测试</h1>
+    <div class="test">
+        <p>如果你能看到这段文字，说明HTML文件可以正常打开</p>
+    </div>
+    
+    <div class="test">
+        <p>CSS测试：<span style="color: red; font-weight: bold;">红色粗体文字</span></p>
+    </div>
+    
+    <div class="test">
+        <p>JavaScript测试：</p>
+        <button onclick="alert('JavaScript正常工作！')">点击测试</button>
+    </div>
+    
+    <div class="test">
+        <h3>文件检查清单：</h3>
+        <ul>
+            <li>index.html - 主页面</li>
+            <li>styles.css - 样式文件</li>
+            <li>app.js - JavaScript文件</li>
+        </ul>
+        <p>请确保这三个文件在同一个文件夹中</p>
+    </div>
+    
+    <div class="test">
+        <h3>打开主系统：</h3>
+        <a href="index.html" style="display: inline-block; background: #667eea; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">打开装修管理系统</a>
+    </div>
+    
+    <script>
+        console.log('测试页面加载成功');
+        
+        // 检查文件
+        fetch('styles.css')
+            .then(() => console.log('✓ styles.css 存在'))
+            .catch(() => console.error('✗ styles.css 未找到'));
+            
+        fetch('app.js')
+            .then(() => console.log('✓ app.js 存在'))
+            .catch(() => console.error('✗ app.js 未找到'));
+    </script>
+</body>
+</html>
